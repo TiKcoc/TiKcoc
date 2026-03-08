@@ -1,56 +1,86 @@
-```markdown
-# AI Workstation Builder
+# Karsten Schildgen — AI Workstation Builder
 
-## Brief Intro
-Hello! I'm an AI Workstation Builder specializing in creating developer tools powered by artificial intelligence.
+## Founder of [AiImp Development](https://github.com/AiImpDevelopment)
 
-## Tech Stack Badges
-- [Rust](https://www.rust-lang.org/)
-- [TypeScript](https://www.typescriptlang.org/)
-- [Svelte](https://svelte.dev/)
-- [Tauri](https://tauri.studio/)
-- [Python](https://www.python.org/)
+I build **Nexus AI Workstation** — the complete AI-powered desktop workstation for developers.
+One app. 85+ Rust backend commands. 42 AI workers. Zero cloud dependency.
 
-## Featured Project
-### Nexus AI Workstation
-[GitHub Repository](https://github.com/AiImpDevelopment/nexus-workstation)
-AI-Powered Desktop Workstation for Developers
+[\![Nexus](https://img.shields.io/badge/Nexus-AI%20Workstation-blue?style=for-the-badge&logo=rust)](https://github.com/AiImpDevelopment/nexus-workstation)
+[\![Stars](https://img.shields.io/github/stars/AiImpDevelopment/nexus-workstation?style=for-the-badge)](https://github.com/AiImpDevelopment/nexus-workstation)
 
-## Key Features
-- **Local AI Model Orchestration**: Utilize Ollama, llama.cpp, and HuggingFace for efficient AI model deployment.
-- **CDP Browser Automation Engine**: Automate browser tasks with a robust automation engine.
-- **Docker Container Management**: Efficiently manage Docker containers for seamless development.
+---
 
-## Freelance Services
-I offer expert services in:
-- **AI Workstation Development**: Build custom workstations using Rust, Tauri, and Svelte.
-- **Local LLM Integration**: Integrate AI models like Ollama and llama.cpp into your applications.
-- **Desktop App Development**: Create cross-platform desktop apps with Tauri 2.
+### What is Nexus?
 
-## Current Focus Areas
-- Enhancing AI model deployment efficiency in local environments.
-- Expanding browser automation capabilities for seamless workflows.
-- Improving Docker management tools for developers.
+Nexus replaces your entire AI development toolchain with a single desktop app:
 
-## Stats Context
-```json
-{
-  "timestamp": "2026-03-08T13:05:24.522833+00:00",
-  "repos": {
-    "AiImpDevelopment/nexus-workstation": {
-      "forks": 1,
-      "open_issues": 0,
-      "stars": 3,
-      "watchers": 3
-    }
-  }
-}
+| Feature | Details |
+|---------|---------|
+| **Multi-Model AI Chat** | Intelligent routing across 28+ free models (Ollama + OpenRouter) |
+| **CDP Browser Engine** | 15+ Chrome DevTools Protocol commands — navigate, click, fill, extract, screenshot |
+| **AI Browser Agent** | OpAgent pattern with multi-step reasoning and webhook integration (n8n, Zapier) |
+| **Web Scraper** | Built-in scraper with batch processing and metadata extraction |
+| **Standalone Orchestrator** | 42 task workers with neuroscience-inspired Hebbian trust scoring |
+| **Docker Management** | Full container lifecycle — start, stop, restart, logs, system stats |
+| **GitHub Integration** | Repo browser, issues, PRs with language color coding |
+| **Monaco IDE** | Code editor with AI agent assistant and file operations |
+| **Evaluation Chain** | Agent-as-Judge with multi-dimensional scoring (correctness, safety, performance) |
+| **Theme Engine** | BenikUI-inspired deep customization with WCAG accessibility validation |
+| **Layout Manager** | Drag-and-drop widget arrangement with save/load profiles |
+| **System Monitor** | Real-time CPU, RAM, GPU, VRAM, temperature metrics |
+
+### The Numbers
+
 ```
-```markdown
+17,900+ lines of production Rust/TypeScript/Svelte
+85+     Tauri backend commands
+42      AI task workers (neuroscience-inspired orchestration)
+28+     free AI models (zero API key required)
+90+     UI components (Shadcn/bits-ui + custom)
+17      reactive Svelte 5 stores
+11      application pages
+68      automated tests
+3       platforms (Linux, Windows, macOS)
+$0      monthly cost for AI (offline-first architecture)
+```
+
+### Tech Stack
+
+```
+Backend:   Rust + Tauri 2.10 + Tokio (async runtime)
+Frontend:  Svelte 5 + TypeScript + TailwindCSS v4
+UI:        bits-ui (Shadcn) + Monaco Editor + xterm.js
+Database:  SQLite (rusqlite, WAL mode) — zero external dependencies
+AI:        Ollama + llama.cpp + HuggingFace Hub + FastEmbed + Candle
+Browser:   chromiumoxide (CDP) + Patchright + curl_cffi
+DevOps:    GitHub Actions CI/CD + Docker
+```
+
+### Architecture
+
+The orchestrator uses peer-reviewed neuroscience principles:
+
+- **Hebbian/STDP Trust** — Workers earn trust through successful co-activation ([Bi & Poo 1998](https://doi.org/10.1523/JNEUROSCI.18-24-10464.1998))
+- **MAPE-K Self-Healing** — Autonomous service recovery with circuit breakers ([IBM 2003](https://doi.org/10.1109/MC.2003.1160055))
+- **FSRS-5 Scheduling** — Optimal task timing via spaced repetition research
+- **Event Bus** — Ring buffer (1000 events), 8 event types, pub/sub architecture
+
+### Freelance Services
+
+I build the same production-grade systems for clients:
+
+- **AI Desktop Apps** — Rust + Tauri + Svelte, cross-platform, offline-first
+- **Local AI Integration** — Ollama, llama.cpp, RAG pipelines, multi-model routing
+- **Browser Automation** — CDP engine, anti-bot bypass, AI-powered agents
+- **Enterprise Dashboards** — Real-time monitoring, Docker management, system metrics
+
+### Links
+
+- **Product**: [Nexus AI Workstation](https://github.com/AiImpDevelopment/nexus-workstation)
+- **Company**: [AiImp Development](https://github.com/AiImpDevelopment)
+- **Location**: Germany (CET/CEST)
+- **Languages**: German (native), English (professional)
+
 ---
 
-## Contact Me
-Feel free to reach out for collaborations or freelance opportunities.
-
----
-Thank you for visiting my GitHub profile!
+*Built with Rust. Powered by open source. Owned by you.*
