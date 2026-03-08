@@ -1,41 +1,56 @@
-# Hi, I'm TiKcoc
+```markdown
+# AI Workstation Builder
 
-**AI Workstation Builder | Rust, Tauri, Svelte, Local AI**
+## Brief Intro
+Hello! I'm an AI Workstation Builder specializing in creating developer tools powered by artificial intelligence.
 
-I build developer tools that bring AI capabilities directly to your desktop — no cloud dependency required.
+## Tech Stack Badges
+- [Rust](https://www.rust-lang.org/)
+- [TypeScript](https://www.typescriptlang.org/)
+- [Svelte](https://svelte.dev/)
+- [Tauri](https://tauri.studio/)
+- [Python](https://www.python.org/)
 
 ## Featured Project
+### Nexus AI Workstation
+[GitHub Repository](https://github.com/AiImpDevelopment/nexus-workstation)
+AI-Powered Desktop Workstation for Developers
 
-### [Nexus AI Workstation](https://github.com/AiImpDevelopment/nexus-workstation)
-
-AI-Powered Desktop Workstation for Developers. Built with **Rust**, **Tauri 2**, **Svelte 5**, **TypeScript**, and **SQLite**.
-
-- Local AI model orchestration (Ollama, llama.cpp, HuggingFace)
-- CDP browser automation engine
-- Docker container management
-- GitHub integration with AI-assisted workflows
-- Cross-platform: Linux, Windows, macOS
-
-## Tech Stack
-
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![Svelte](https://img.shields.io/badge/Svelte-FF3E00?style=flat&logo=svelte&logoColor=white)
-![Tauri](https://img.shields.io/badge/Tauri-24C8D8?style=flat&logo=tauri&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
-
-## Current Focus
-
-- Building Nexus AI Workstation for commercial release
-- Local-first AI orchestration patterns
-- Rust + Tauri for high-performance cross-platform desktop apps
-- CDP browser automation and web scraping
+## Key Features
+- **Local AI Model Orchestration**: Utilize Ollama, llama.cpp, and HuggingFace for efficient AI model deployment.
+- **CDP Browser Automation Engine**: Automate browser tasks with a robust automation engine.
+- **Docker Container Management**: Efficiently manage Docker containers for seamless development.
 
 ## Freelance Services
+I offer expert services in:
+- **AI Workstation Development**: Build custom workstations using Rust, Tauri, and Svelte.
+- **Local LLM Integration**: Integrate AI models like Ollama and llama.cpp into your applications.
+- **Desktop App Development**: Create cross-platform desktop apps with Tauri 2.
 
-- AI Workstation Development (Rust/Tauri/Svelte)
-- Local LLM Integration (Ollama, llama.cpp, HuggingFace)
-- Desktop App Development (cross-platform, Tauri 2)
-- Browser Automation (CDP, Playwright, Puppeteer)
-- AI Pipeline Engineering (orchestration, embeddings, RAG)
+## Current Focus Areas
+- Enhancing AI model deployment efficiency in local environments.
+- Expanding browser automation capabilities for seamless workflows.
+- Improving Docker management tools for developers.
+
+## Stats Context
+```json
+{
+  "timestamp": "2026-03-08T13:05:24.522833+00:00",
+  "repos": {
+    "AiImpDevelopment/nexus-workstation": {
+      "forks": 1,
+      "open_issues": 0,
+      "stars": 3,
+      "watchers": 3
+    }
+  }
+}
+```
+```markdown
+---
+
+## Contact Me
+Feel free to reach out for collaborations or freelance opportunities.
+
+---
+Thank you for visiting my GitHub profile!
